@@ -1,0 +1,54 @@
+# Version control
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+Jenkinsfile
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+
+# Build and output
+bin/
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test files and coverage
+*_test.go
+coverage.out
+*.cover
+.coverage/
+
+# Dependencies (optional - remove if using vendor)
+# vendor/
+
+# Example and documentation
+examples/
+docs/
+*.md
+LICENSE
+
+# Docker files (when building inside container)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Misc
+output/
+*.log
+.tmp/

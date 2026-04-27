@@ -1,0 +1,83 @@
+version: '3.8'
+
+services:
+  parser:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: product-parser
+
+    # Environment variables
+    environment:
+      - PARSER_OUTPUT=/app/output
+      - PARSER_TIMEOUT=30s
+      - PARSER_RETRIES=3
+      - TZ=Europe/Moscow
+
+    # Volume mounts
+    volumes:
+      - ./output:/app/output
+      - ./config:/app/config:ro
+
+    # Port mappings (if needed for monitoring)
+    ports:
+      - "8080:8080"
+
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 512M
+        reservations:
+          cpus: '0.5'
+          memory: 256M
+
+    # Restart policy
+    restart: unless-stopped
+
+    # Logging
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+        labels: "service=product-parser"
+
+    # Health check
+    healthcheck:
+      test: ["CMD", "test", "-d", "/app/output"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+    # Network
+    networks:
+      - parser-network
+
+  # Optional: Proxy service for testing
+  proxy:
+    image: tinyproxy:latest
+    container_name: parser-proxy
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./proxy-config:/etc/tinyproxy
+    environment:
+      - TINYPROXY_PORT=8888
+      - TINYPROXY_TIMEOUT=600
+    networks:
+      - parser-network
+    profiles:
+      - with-proxy
+
+networks:
+  parser-network:
+    driver: bridge
+
+volumes:
+  output:
+    driver: local
+  config:
+    driver: local

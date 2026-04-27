@@ -1,0 +1,8 @@
+github.com/PuerkitoBio/goquery v1.8.1 h1:uQxhNlArOIdbrH1tr0UXwdVFgDcZDwsdiYa0ZtfVyc=
+github.com/PuerkitoBio/goquery v1.8.1/go.mod h1:Q8ICL1kNUJ2sXGoAhPGkcnd8T3dNOThcSXM9YYDLNw=
+github.com/andybalholm/cascadia v1.3.1 h1:nhxNvWkq9SEKGUNPfmLsEQoDjiCS73Fh8D8gV63+7w=
+github.com/andybalholm/cascadia v1.3.1/go.mod h1:R4AoFAYPVJ3lT5uc+cjRJsDOt+0kxSJutNm4qDt5I0=
+golang.org/x/net v0.27.0 h1:5K3Yzhay2fIB9+IWP8/NvBIykO5xXEkp+6H2HH8ejg=
+golang.org/x/net v0.27.0/go.mod h1:dDi0PyhWnoiL/o+sSfqLFfV/9bCT7t8vJY6aLX7qAo=
+golang.org/x/text v0.16.0 h1:a94ExnEXNtEwYLGJSIUxnWoxoRz/ZcCUs8UFQ7mkNM=
+golang.org/x/text v0.16.0/go.mod h1:GhwF1Be+LQoKShO3cGOHzqOgQrDKY7e9uT42wKKxYY=

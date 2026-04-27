@@ -1,0 +1,102 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+parser
+parser-linux
+parser-mac
+parser.exe
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.out
+coverage.html
+*.cover
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.jmx
+.settings/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build and dist directories
+dist/
+build/
+bin/
+
+# Output and data directories
+output/
+results/
+data/
+*.log
+*.json
+*.csv
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.orig
+.tmp/
+
+# OS files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Go pprof output
+cpu.prof
+mem.prof
+*.pprof
+
+# Test outputs
+test-results/
+*.coverprofile
+
+# Generated files
+*.generated.go
+
+# Docker artifacts
+docker-compose.override.yml
+
+# Backup files
+*.backup
+*.swp
+*~
+
+# Private/sensitive files
+secrets/
+*.key
+*.pem
+config.local.yaml
+
+# Third-party
+node_modules/
+npm-debug.log
